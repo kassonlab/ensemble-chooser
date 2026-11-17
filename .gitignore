@@ -1,0 +1,12 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Figures drawn by the scripts in 06_figures/ (redraw them; they are not tracked)
+/figures/
+
+# Raw data downloaded by 00_data/download_zenodo.sh (too large for git)
+/data/
+
+# Large intermediate files written by the analysis scripts (can be regenerated)
+/work/

@@ -1,0 +1,63 @@
+{
+  "spec_freq_mhz": 600.0,
+  "tau_c_ns": 10.442,
+  "tau_c_rex_corrected_ns": null,
+  "exchange_excluded_resids": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    18,
+    42,
+    44,
+    60,
+    61,
+    83,
+    84
+  ],
+  "n_residues_used": 56,
+  "n_residues_total": 83,
+  "iterations": [
+    {
+      "iteration": 0,
+      "n_residues": 73,
+      "n_outliers": 6,
+      "tau_c_ns": 10.637776448479348,
+      "sd": 0.11174531514503744
+    },
+    {
+      "iteration": 1,
+      "n_residues": 67,
+      "n_outliers": 3,
+      "tau_c_ns": 10.545472955644364,
+      "sd": 0.08947092339975128
+    },
+    {
+      "iteration": 2,
+      "n_residues": 64,
+      "n_outliers": 5,
+      "tau_c_ns": 10.526437311878492,
+      "sd": 0.083834061279226
+    },
+    {
+      "iteration": 3,
+      "n_residues": 59,
+      "n_outliers": 3,
+      "tau_c_ns": 10.45922956619916,
+      "sd": 0.07722311281227362
+    },
+    {
+      "iteration": 4,
+      "n_residues": 56,
+      "n_outliers": 0,
+      "tau_c_ns": 10.441709547072623,
+      "sd": 0.07344522818629381
+    }
+  ]
+}

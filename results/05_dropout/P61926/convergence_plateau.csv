@@ -1,0 +1,7 @@
+method,param,n_runs_max,r_full,n_residues,tol,tol_source,plateau_N_median,plateau_N_strict,strict_fraction,tau_c_ns,MHz
+bioemu,R1,30,0.736372,73,0.054712,se_of_r,3,6,0.95,2.27,900
+bioemu,R2,30,0.880883,73,0.026779,se_of_r,7,16,0.95,2.27,900
+bioemu,NOE,30,0.913104,70,0.020310,se_of_r,6,16,0.95,2.27,900
+AF3,R1,10,0.614913,73,0.074329,se_of_r,1,3,0.95,2.27,900
+AF3,R2,10,0.760888,73,0.050325,se_of_r,1,4,0.95,2.27,900
+AF3,NOE,10,0.827253,70,0.038563,se_of_r,2,3,0.95,2.27,900

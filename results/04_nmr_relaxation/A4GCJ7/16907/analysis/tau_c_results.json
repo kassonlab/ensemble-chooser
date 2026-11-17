@@ -1,0 +1,17 @@
+{
+  "spec_freq_mhz": 600.0,
+  "tau_c_ns": 8.238,
+  "tau_c_rex_corrected_ns": null,
+  "exchange_excluded_resids": [],
+  "n_residues_used": 20,
+  "n_residues_total": 21,
+  "iterations": [
+    {
+      "iteration": 0,
+      "n_residues": 20,
+      "n_outliers": 0,
+      "tau_c_ns": 8.238008529302851,
+      "sd": 0.04582596746600069
+    }
+  ]
+}
